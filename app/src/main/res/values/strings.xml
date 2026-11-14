@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SlotMachine</string>
+    <string name="slot_machine">SLOT MACHINE</string>
+    <string name="by_igor">BY IGOR</string>
+    <string name="punteggio">PUNTI: 100</string>
+    <string name="buona_fortuna">BUONA FORTUNA!</string>
+    <string name="gira">GIRA!</string>
+    <string name="costo_giro">Costo giro: 1,00 €</string>
+</resources>
