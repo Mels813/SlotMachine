@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@raw/sfondohome">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BENVENUTO"
+        android:textColor="#FFD700"
+        android:textSize="28sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/txtSaldo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Saldo: 100 €"
+        android:textColor="#FFD700"
+        android:textSize="22sp"
+        android:layout_marginTop="30dp"/>
+
+    <Button
+        android:id="@+id/btnAggiungi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aggiungi soldi online"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/btnPreleva"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Preleva soldi online"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnGioca"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="GIOCA SLOTMACHINE"
+        android:layout_marginTop="30dp"/>
+
+</LinearLayout>
